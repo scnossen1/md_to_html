@@ -310,8 +310,8 @@ def main():
     with open(output_path, 'w', encoding='utf-8') as f:
         f.write(html)
     
-    print(f"✓ Converted {input_path} -> {output_path}")
-    print(f"  Title: {title}")
+    print(f"Converted {input_path} -> {output_path}")
+    print(f"Title: {title}")
 
 
 if __name__ == '__main__':
