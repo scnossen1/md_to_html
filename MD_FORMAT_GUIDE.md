@@ -1,34 +1,8 @@
-# Markdown Format Guide for Blog Conversion
+# Markdown Format Guide
 
-This guide explains how to write Markdown files that convert cleanly to HTML using `md_to_html.py`.
+How to write Markdown that converts cleanly to HTML using `md_to_html.py`.
 
-## Quick Start
-
-```bash
-# Basic usage (auto-generates title from filename)
-python md_to_html.py my_post.md
-
-# With custom title
-python md_to_html.py my_post.md -t "My Custom Title"
-
-# Custom output path
-python md_to_html.py my_post.md -o posts/my_post.html
-
-# Custom back link (for nested folders)
-python md_to_html.py my_post.md -b "../../index.html"
-```
-
-## Supported Markdown Elements
-
-This converter uses HTML 4.01 tags that work on every browser ever made, including very old ones:
-
-- `<b>` for bold (visual, maximally compatible)
-- `<i>` for italic (visual, maximally compatible)
-- `<u>` for underline (visual, maximally compatible)
-- `<a>` for links (supported since HTML 2.0)
-- Basic lists, headings, and code blocks
-
-No semantic tags, no external libraries, no fancy features. Just clean, fail-safe HTML that works everywhere.
+This converter uses HTML 4.01 tags for maximum browser compatibility, including very old browsers. No semantic tags—just clean, fail-safe HTML that works everywhere.
 
 ### Headings
 
