@@ -35,7 +35,3 @@ python md_to_html.py input.md -b "../../index.html"
 ## License
 
 MIT
-
-## Contributing
-
-Feel free to submit issues and enhancement requests!
